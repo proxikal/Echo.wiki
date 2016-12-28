@@ -23,9 +23,7 @@ This means when someone joins the server Echo will do something!
 .auto jnevnt=
    {protect}
    {Event:Join}
-   {ars:
-      mchk101
-   }
+   {ars:mchk101}
 ```
 Alright so what we are doing is protecting the key.
 This means no one can call it or trigger it via typing.
