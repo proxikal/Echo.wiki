@@ -28,5 +28,5 @@ is no longer available in **gaming** unless you add it to that channels locked A
 ```php
 .lockprofile profilename  // Locks the profile to a channel.
 .checkprofile             // Checks to see if a profile is locked to a current channel.
-.unlock                  // Unlocks a profile from your channel, and re-locks the default A.R.S
+.unlockprofile            // Unlocks a profile from your channel, and re-locks the default A.R.S
 ```
