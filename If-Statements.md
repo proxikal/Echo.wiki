@@ -1,5 +1,5 @@
 # Introducing the new If Statments!
-Echo now has the power to use (somewhat) comples if statements!  
+Echo now has the power to use (somewhat) complex if statements!  
 Before we start I want to make sure you understand `use |`  
 **use |** is a way to define what your if statement is looking for.  
 Here's a little example. we're going to use my `Discord ID`
@@ -28,7 +28,7 @@ use | Admin | Owner | Developers
 So if **Bob** Has `Admin` and **Tom** Does __not__, However **Tom** Has `Developers` role.
 Echo will respond with the response. If **Bob** and **Tom** Has neither, echo will not respond.  
 
-### If Statement - Restrict command to User(s)
+### If Statement - Restrict command to User(s) (ID Method)
 ```php
 .auto .test2={init}
 use | 146046383726657536
@@ -38,14 +38,59 @@ use | 146046383726657536
     {/user} doesn't have access to this command.
 }
 ```
+### If Statement - Restrict commands to User(s) (Name method)
+> This method really isn't safe. People can change their names!  
+```php
+.auto .test2={init}
+use | Proxy
+{if(isuser):
+    {/user} can use this command!
+} (else) {
+    {/user} doesn't have access to this command.
+}
+```
 Make sure to __Read above__ to learn how to define multiple users.  
   
-### If Statement - Restrict command to Channel(s)
+### If Statement - If username Contains word(s)  
+```php
+.auto .test2={init}
+use | noob | hex | fudge
+{if(user|contains):
+    {/user} contains the words in their username!
+} (else) {
+    {stop}
+}
+```
+   
+### If Statement - If nickname Contains word(s)  
+```php
+.auto .test2={init}
+use | noob | hex | fudge
+{if(nick|contains):
+    {/user} contains the words in their nickname!
+} (else) {
+    {stop}
+}
+```
+  
+  
+### If Statement - Restrict command to Channel(s) (ID Method)
 ```php
 .auto .test={init}
 use | 265348251266449409
 {if(ischannel):
     This command will work!
+} (else) {
+    {/user} this command is restricted from this channel.
+}
+```
+  
+### If Statement - Restrict command to Channel(s) (Name Method)
+```php
+.auto .test={init}
+use | general | lobby | nsfw-room
+{if(ischannel):
+    This command will work! in this channel!
 } (else) {
     {/user} this command is restricted from this channel.
 }
