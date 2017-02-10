@@ -9,4 +9,5 @@
 | [Using If Statements](https://github.com/proxikal/Echo/wiki/If-Statements)  | Learn how to use If Statements with Echo.  |
 | [Echo + Virus Total](https://github.com/proxikal/Echo/wiki/Echo-plus-VT)  | Learn how Echo can protect your Members.  |
 | [A.R.S Profile locking](https://github.com/proxikal/Echo/wiki/Channel-Profiles)  | Learn how to lock A.R.S Profiles to channels.  |
+| [Dynamic Statements](https://github.com/proxikal/Echo/wiki/Dynamic-Statements) | More simple and dynamic statements! |
    
