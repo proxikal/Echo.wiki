@@ -9,6 +9,7 @@
 | Channel.Name |
 | Role.Name |
 | User.DiscordID |
+| Day.Monday? |
   
 ### Params.*.*?
 ```php
@@ -28,6 +29,12 @@ NicknameContains.Hex?:Your nickname contains the word Hex!
 ```
 > Based on what your nickname is you will get a response (if any at all)  
   
+### Day.*.*
+```php
+Day.Friday?:Hey it's Fridat!
+Day.Saturday?:Partaaay time!!
+```
+
 ### All the others!
 ```php
 .auto &.test {params}={init}
