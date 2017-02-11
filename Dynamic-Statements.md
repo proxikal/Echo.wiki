@@ -31,6 +31,7 @@ NicknameContains.Hex?:Your nickname contains the word Hex!
   
 ### Day.*.*
 ```php
+.auto .test={init}
 Day.Friday?:Hey it's Fridat!
 Day.Saturday?:Partaaay time!!
 ```
