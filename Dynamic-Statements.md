@@ -15,7 +15,6 @@
 ```php
 .auto &.test {params}={init}
 Params.Hello?:Hello, {/user}!
-ParamsContains.Me?:Not you, Me!
 Params.Gross?:{/user} I'm not gross!! :(
 ```
 > Now when you type `.test Hello` you will get the set response etc..  
