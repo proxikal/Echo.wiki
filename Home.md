@@ -12,3 +12,5 @@
 | [A.R.S Error Reporting](https://github.com/proxikal/Echo/wiki/A.R.S-Error-Reporting)  | Learn how to reveal A.R.S Errors  |
 | [A.R.S Functions](https://github.com/proxikal/EchoRepository)  | Learn how to simplify your A.R.S With Functions!  |
 | [Dynamic Statements](https://github.com/proxikal/Echo/wiki/Dynamic-Statements) | More simple and dynamic statements! |
+| [Global Variables](https://github.com/proxikal/Echo/wiki/Global-Variables) | Learn how to make your A.R.S more Simple with Variables! |
+
