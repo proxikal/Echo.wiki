@@ -52,7 +52,7 @@ if($_GET['id'] == "roles") {
 Alright now that you have your **Landing Page** Created let's move to Echo.  
 **A.R.S Step #1:** Setting the main command up.  
 ```
-.auto pform=
+.auto pform={init}
    {protect}
    {json|members:
       http://localhost/collection.php?id=members&gid={guild|id}
@@ -64,7 +64,7 @@ If you don't echo a response, Echo will not post anything.
 **A.R.S Step #2:** Linking the A.R.S To Events  
 *Member Join Event*
 ```
-.auto jnevnt=
+.auto jnevnt={init}
    {protect}
    {Event:Join}
    {ars:
@@ -73,7 +73,7 @@ If you don't echo a response, Echo will not post anything.
 ```
 *Member Leave Event*
 ```
-.auto lvevnt=
+.auto lvevnt={init}
    {protect}
    {Event:Leave}
    {ars:
@@ -82,7 +82,7 @@ If you don't echo a response, Echo will not post anything.
 ```
 *Member Update Event*
 ```
-.auto updevnt=
+.auto updevnt={init}
    {protect}
    {Event:MemberUpdate}
    {ars:
