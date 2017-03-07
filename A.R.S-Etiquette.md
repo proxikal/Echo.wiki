@@ -1,13 +1,13 @@
 ## Introducing **A.R.S Etiquette**.
   
-**Not Proper:**
+**Not Proper:** *(But still works!)*
 ```
-.auto &.give {params}={role:{params}}
+.auto &.give {params}={init}{role:{params}}
 ```
   
 **Proper:**
 ```
-.auto &.give {params}=
+.auto &.give {params}={init}
 {role:
    {params}
 }
