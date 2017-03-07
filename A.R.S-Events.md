@@ -20,7 +20,7 @@ This means when someone joins the server Echo will do something!
   
 **STEP #1:**
 ```
-.auto jnevnt=
+.auto jnevnt={init}
    {protect}
    {Event:Join}
    {ars:mchk101}
@@ -34,7 +34,7 @@ Now we need to make another trigger. This time we encrypt it!
   
 **STEP #2:**
 ```
-.auto64 mchk101=
+.auto64 mchk101={init}
    {protect}
    {sleep:15m}
    {role:
