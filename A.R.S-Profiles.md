@@ -4,6 +4,16 @@ And than load, save at any time.
 By default you have no profiles. just your normal A.R.S File.  
 you can check by typing **.profiles**  
   
+Creating a fresh profile.
+```
+.create -p profile-name
+```
+  
+Deleting a profile
+```
+.delete -p profile-name
+```
+  
 Alright let's save your current A.R.S File to a profile.  
 ```
 .save -p profile-name
